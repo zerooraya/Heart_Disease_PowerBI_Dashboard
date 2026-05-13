@@ -3,7 +3,10 @@
 ## 📌 Project Overview
 This project is an interactive **Power BI dashboard** designed to analyze heart disease patient data.  
 It provides insights into patient demographics, medical indicators, and risk factors to support better understanding of heart disease patterns.
+---
+## 🖼️ Dashboard Preview
 
+![Dashboard](Heart_Disease_Dashboard.png)
 ---
 
 ## 📊 Dashboard Features
