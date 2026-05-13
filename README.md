@@ -26,12 +26,6 @@ It provides insights into patient demographics, medical indicators, and risk fac
 - 📉 **Trend Analysis**
   - Risk factors across age groups
 
----
-
-## 🖼️ Dashboard Preview
-![Dashboard](Heart_Dashboard.png)
-
----
 
 ## 🗂️ Dataset
 - File: `Heart_Disease_Dataset (1).xlsx`
