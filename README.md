@@ -35,20 +35,6 @@ It provides insights into patient demographics, medical indicators, and risk fac
   - Risk factors (smoking, diabetes, hypertension)
   - Survival status
 
----
-
-## 📁 Project Structure
-
-Heart_Disease_PowerBi_Dashboard/
-│
-├── Heart_Disease_PowerBi_Dashboard.pbix
-├── Heart_Disease_Dataset (1).xlsx
-├── Heart_Dashboard.png
-└── README.md
-
-
----
-
 ## 🛠️ Tools & Technologies
 - Power BI Desktop
 - Microsoft Excel
